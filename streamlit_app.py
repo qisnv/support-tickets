@@ -18,7 +18,7 @@ st.write(
 )
 
 # Create a random Pandas dataframe with existing tickets.
-if "df" not in st.session_state:
+if "df" not in st.state:
 
     # Set seed for reproducibility.
     np.random.seed(42)
